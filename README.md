@@ -1,6 +1,3 @@
-I run Administration and IT for a restoration company, and I'm finishing an M.S. in
-Digital Forensics with a concentration in penetration testing and reverse engineering.
-
 Most of what's here started as something I needed and couldn't find, or something a class made me
 curious enough to build.
 
@@ -21,20 +18,9 @@ something locally run.
 
 ## Homelab
 
-Two-node Proxmox cluster running Windows 11, Kali, and Ubuntu VMs for reverse engineering coursework
-and OS-specific tooling, with Nginx Proxy Manager fronting internal services, test web servers, a
-Kiwix offline knowledge server, and an RSS aggregator. Around it: a RAID 1 NAS, Pi-hole DNS on a
-Pi Zero 2 W, and Home Assistant on a Pi 5.
-
-Most of what I publish here gets broken in that lab first.
-
-## What I work with
-
-**Forensics and RE** — Autopsy, FTK Imager, REMnux, Cutter, Malcat, Detect It Easy, ProcMon, RegShot, INetSim, ALEAPP, iLEAPP
-
-**Network** — Zeek, Snort, tcpdump, NetworkMiner, Wireshark, Nmap
-
-**Systems** — Ubuntu, Proxmox, VMware, Python, SQL, Bash
+Two-node Proxmox cluster running Windows 11, Kali, and Ubuntu VMs for reverse engineering things
+and OS-specific tooling, test web servers, a Kiwix offline knowledge server, 
+and an RSS aggregator. Around it: a RAID 1 NAS, Pi-hole DNS on a Pi Zero 2 W, and Home Assistant on a Pi 5.
 
 ## Elsewhere
 
